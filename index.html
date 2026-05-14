@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игровой портал: Терминатор, Марио, The Last of Us</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    
+<link rel="manifest" href="manifest.json">
+
+
+<link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/icon-512.png">
+</head>
+<body>
+    <!-- Переключатель тёмной темы -->
+    <label class="theme-switcher">
+        <input type="checkbox" id="theme-toggle">
+        <span class="slider"></span>
+    </label>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo"><a href="#">GamePortal</a></h1>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#terminator">Терминатор</a></li>
+                    <li><a href="#mario">Супер Марио</a></li>
+                    <li><a href="#last-of-us">The Last of Us</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="cta-button" onclick="openModal()">Войти</button>
+        </div>
+    </header>
+
+    <!-- Главный экран с анимацией -->
+    <section class="hero fade-in">
+        <div class="container">
+            <h2>Легендарные миры в одном портале</h2>
+            <p>Погрузитесь в атмосферу «Терминатора», «Супер Марио» и «The Last of Us». Новости, обзоры и эксклюзивные скриншоты.</p>
+            <a href="#terminator" class="cta-button">Выбрать игру</a>
+        </div>
+    </section>
+<section id="reviews" class="section reviews fade-in">
+    <div class="container">
+        <h2>Отзывы игроков</h2>
+        <div class="slider-container">
+            <div class="slider-track">
+                <div class="slide active">
+                    <div class="review-card">
+                        <p>"Атмосфера постапокалипсиса в The Last of Us просто завораживает! Эмоции персонажей переданы невероятно."</p>
+                        <span>— Игрок_Игорь</span>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="review-card">
+                        <p>"Марио — это классика, в которую хочется играть снова и снова. Идеальный платформер для любого возраста."</p>
+                        <span>— RetroGamer</span>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="review-card">
+                        <p>"Экшен в стиле Терминатора держит в напряжении до самого финала! Оружие и враги проработаны отлично."</p>
+                        <span>— CyberFan</span>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="review-card">
+                        <p>"Портал очень удобный, новости публикуются быстро, а обзоры написаны живым языком. Спасибо разработчикам!"</p>
+                        <span>— GameMaster</span>
+                    </div>
+                </div>
+            </div>
+            <button class="slider-btn prev" onclick="prevSlide()">❮</button>
+            <button class="slider-btn next" onclick="nextSlide()">❯</button>
+        </div>
+    </div>
+</section>
+    <section id="terminator" class="section game-block terminator fade-in">
+        <div class="container">
+            <h2>Терминатор: Тёмные судьбы</h2>
+            <img src="images/terminator.jpg" alt="Терминатор" class="game-hero-img">
+            <p>Экшен-игра по мотивам культовой киновселенной. Сражайтесь с машинами в постапокалиптическом будущем.</p>
+        </div>
+    </section>
+
+    <section id="mario" class="section game-block mario fade-in">
+        <div class="container">
+            <h2>Супер Марио: Новые горизонты</h2>
+            <img src="images/mario.jpg" alt="Супер Марио" class="game-hero-img">
+            <p>Легендарный платформер возвращается! Новые уровни и захватывающие приключения в Грибном королевстве.</p>
+        </div>
+    </section>
+
+    <section id="last-of-us" class="section game-block last-of-us fade-in">
+        <div class="container">
+            <h2>The Last of Us: Часть II</h2>
+            <img src="images/last-of-us.jpg" alt="The Last of Us" class="game-hero-img">
+            <p>Глубокая история выживания, сложных выборов и человеческих отношений. Игра, изменившая индустрию.</p>
+        </div>
+    </section>
+
+    <section id="gallery" class="section gallery fade-in">
+        <div class="container">
+            <h2>Галерея скриншотов</h2>
+            <div class="filter-buttons">
+                <button data-filter="all" class="active">Все</button>
+                <button data-filter="terminator">Терминатор</button>
+                <button data-filter="mario">Супер Марио</button>
+                <button data-filter="last-of-us">The Last of Us</button>
+            </div>
+            <div class="gallery-grid">
+                <img src="images/screenshot1.jpg" alt="" class="gallery-img terminator" loading="lazy">
+                <img src="images/screenshot2.jpg" alt="" class="gallery-img mario last-of-us" loading="lazy">
+                <img src="images/screenshot3.jpg" alt="" class="gallery-img last-of-us terminator" loading="lazy">
+                <img src="images/screenshot4.jpg" alt="" class="gallery-img mario" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="section contact fade-in">
+        <div className='container'>
+            <h2>Контакты</h2>
+            <form id="contact-form" className='contact-form'>
+                <input type='text' name='name' placeholder='Ваше имя' required />
+                <input type='email' name='email' placeholder='Ваш email' required />
+                <textarea name='message' placeholder='Сообщение' rows='5' required></textarea>
+                <button type='submit' className='cta-button'>Отправить</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Модальное окно (авторизация) -->
+    <div id='modal' className='modal'>
+        <div className='modal-content'>
+            <span className='close-btn' onclick='closeModal()'>×</span>
+            <h3>Вход на портал</h3>
+            <form id='login-form'>
+                <input type='text' name='login' placeholder='Логин' required />
+                <input type='password' name='password' placeholder='Пароль' required />
+                <button type='submit' className='cta-button'>Войти</button>
+            </form>
+        </div>
+    </div>
+
+    <footer className='footer'>
+        <div className='container'>
+            <p>© 2026 Игровой портал. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
