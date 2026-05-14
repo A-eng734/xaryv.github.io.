@@ -3,6 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Игровой портал с новостями, обзорами и эксклюзивными скриншотами по играм Терминатор, Супер Марио и The Last of Us.">
+<meta name="keywords" content="игры, игровой портал, Терминатор, Супер Марио, The Last of Us, новости игр, обзоры, скриншоты">
+
+<meta name="author" content="Александр">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#ff6b6b">
+
+<link rel="icon" href="/images/icon-192.png" type="image/png">
+
     <title>Игровой портал: Терминатор, Марио, The Last of Us</title>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
@@ -78,29 +87,42 @@
         </div>
     </div>
 </section>
-    <section id="terminator" class="section game-block terminator fade-in">
-        <div class="container">
-            <h2>Терминатор: Тёмные судьбы</h2>
-            <img src="images/terminator.jpg" alt="Терминатор" class="game-hero-img">
-            <p>Экшен-игра по мотивам культовой киновселенной. Сражайтесь с машинами в постапокалиптическом будущем.</p>
-        </div>
-    </section>
+        <!-- Блок пагинации (кнопки) -->
+<div class="pagination-buttons">
+  <button class="page-btn active" data-page="1">1</button>
+  <button class="page-btn" data-page="2">2</button>
+  <button class="page-btn" data-page="3">3</button>
+</div>
 
-    <section id="mario" class="section game-block mario fade-in">
-        <div class="container">
-            <h2>Супер Марио: Новые горизонты</h2>
-            <img src="images/mario.jpg" alt="Супер Марио" class="game-hero-img">
-            <p>Легендарный платформер возвращается! Новые уровни и захватывающие приключения в Грибном королевстве.</p>
-        </div>
-    </section>
+<div class="content-pages">
 
-    <section id="last-of-us" class="section game-block last-of-us fade-in">
-        <div class="container">
-            <h2>The Last of Us: Часть II</h2>
-            <img src="images/last-of-us.jpg" alt="The Last of Us" class="game-hero-img">
-            <p>Глубокая история выживания, сложных выборов и человеческих отношений. Игра, изменившая индустрию.</p>
-        </div>
-    </section>
+  <!-- СТРАНИЦА 1: Терминатор -->
+  <section id="terminator" class="section game-block terminator page active">
+    <div class="container">
+      <h2>Терминатор: Тёмные судьбы</h2>
+      <img src="/images/terminator.jpg" alt="Терминатор" class="game-hero-img">
+      <p>Экшен-игра по мотивам культовой киновселенной. Сражайтесь с машинами в постапокалиптическом будущем.</p>
+    </div>
+  </section>
+
+  <!-- СТРАНИЦА 2: Супер Марио -->
+  <section id="mario" class="section game-block mario page">
+    <div class="container">
+      <h2>Супер Марио: Новые горизонты</h2>
+      <img src="/images/mario.jpg" alt="Супер Марио" class="game-hero-img">
+      <p>Легендарный платформер возвращается! Новые уровни и захватывающие приключения в Грибном королевстве.</p>
+    </div>
+  </section>
+
+  <!-- СТРАНИЦА 3: The Last of Us -->
+  <section id="last-of-us" class="section game-block last-of-us page">
+    <div class="container">
+      <h2>The Last of Us: Часть II</h2>
+      <img src="/images/last-of-us.jpg" alt="The Last of Us" class="game-hero-img">
+      <p>Глубокая история выживания, сложных выборов и человеческих отношений. Игра, изменившая индустрию.</p>
+    </div>
+  </section>
+</div>  
 
     <section id="gallery" class="section gallery fade-in">
         <div class="container">
